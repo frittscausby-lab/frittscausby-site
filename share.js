@@ -54,6 +54,7 @@
     ['yachter-s-delight', 'Yachter’s Delight']
   ];
   var PINNACLE = [
+    ['was-the-thomas-jefferson-wine-a-fake', 'Was the Thomas Jefferson Wine a Fake?'],
     ['villa-maggio-frank-sinatra-last-intact-estate', 'Villa Maggio: Frank Sinatra’s Last Intact Estate'],
     ['a-conversation-with-scott-brown', 'A Conversation with Scott Brown'],
     ['is-using-margin-ever-a-good-idea', 'Is Using Margin Ever a Good Idea?'],

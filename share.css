@@ -48,3 +48,15 @@
   .fc-layout > main.page { padding-left: 1.25rem; padding-right: 1.25rem; padding-bottom: 1rem; }
   .fc-side { position: static; max-height: none; margin: 0 1.25rem 2rem; }
 }
+
+/* Laptop screens: slimmer sidebars and gaps so the article gets the room (Dec 8 2026) */
+@media (min-width: 1301px) and (max-width: 1799px) {
+  .fc-layout { grid-template-columns: clamp(220px, 16vw, 280px) minmax(0, 1fr) clamp(230px, 17vw, 300px);
+    gap: clamp(1.5rem, 2vw, 2.25rem); padding: 0 1rem; max-width: 98vw; }
+  .fc-side { padding: 1.2rem 1.1rem; }
+  .fc-side h2 { font-size: 1.3rem; }
+  .fc-side li a { font-size: 0.92rem; }
+}
+@media (min-width: 1001px) and (max-width: 1300px) {
+  .fc-layout { grid-template-columns: minmax(0, 1fr) 260px; gap: 2rem; }
+}
